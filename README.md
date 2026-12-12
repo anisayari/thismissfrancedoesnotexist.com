@@ -15,3 +15,8 @@ Pour vérifier une publication sous un sous-chemin, utiliser
 `bundle exec jekyll serve --baseurl /demo`. Sur `/demo/`, vérifier que le
 bouton charge un portrait différent, que le compteur change et que le premier
 portrait reste visible quand JavaScript est désactivé.
+
+Si une image manque, le portrait visible reste affiché. Les autres fichiers
+sont proposés en priorité. Quand les alternatives sont épuisées, le bouton
+« Réessayer » relance une tentative manuelle. Pour vérifier ce comportement
+hors ligne, lancer `node --test _tests/gallery.test.cjs`.
