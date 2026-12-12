@@ -19,13 +19,13 @@
 # in the templates via {{ site.myvariable }}.
 domain: thismissfrancedoesnotexist.com       # if you want to force HTTPS, specify the domain without the http at the start, e.g. example.com
 title: thismissfrancedoesnotexist.com
-tagline:  Artificial Intelligence generated Miss France using Deepfake.
-description: Artificial Intelligence generated Miss France using Deepfake.
-image: logo.png
+tagline:  Portraits fictifs générés avec StyleGAN2 par Defend Intelligence.
+description: Portraits fictifs générés avec StyleGAN2 par Defend Intelligence.
+image: /banner.png
 baseurl: "" # the subpath of your site, e.g. /blog
 url: https://thismissfrancedoesnotexist.com
 author : Open Source
-logo : /logo/png
+lang: fr
 
 # Build settings
 #theme: minima
