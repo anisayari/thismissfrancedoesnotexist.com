@@ -270,7 +270,8 @@ Display a random creator
   width: 100%;
   max-width: 40ch;
   height: auto;
-  max-height: min(80vh, 25rem);
+  // Keep CSS min() intact in LibSass so the browser can compare vh and rem.
+  max-height: #{"min(80vh, 25rem)"};
   margin: 0;
 }
 

@@ -38,7 +38,8 @@ body {
 
 #face {
   display: block;
-  width: min(100%, 256px);
+  width: 100%;
+  max-width: 256px;
   height: auto;
   margin: 0 auto 1.5rem;
 }
