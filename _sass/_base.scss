@@ -55,7 +55,10 @@ body {
   padding: .8rem 1.4rem;
   cursor: pointer;
 
-  &:disabled { cursor: progress; }
+  &[aria-disabled="true"] {
+    cursor: progress;
+    opacity: .8;
+  }
 }
 
 #portrait-status {

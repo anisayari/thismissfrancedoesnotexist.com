@@ -16,7 +16,10 @@ Pour vérifier une publication sous un sous-chemin, utiliser
 bouton charge un portrait différent, que le compteur change et que le premier
 portrait reste visible quand JavaScript est désactivé.
 
-Si une image manque, le portrait visible reste affiché. Les autres fichiers
-sont proposés en priorité. Quand les alternatives sont épuisées, le bouton
-« Réessayer » relance une tentative manuelle. Pour vérifier ce comportement
+Le tirage propose chaque fichier une fois par tour et évite de répéter le
+portrait affiché au début du tour suivant. Si une image manque ou prend plus
+de 15 secondes à charger, le portrait visible reste affiché et le bouton
+redevient disponible. Il conserve le focus pendant le chargement pour
+permettre la navigation au clavier. Quand les alternatives sont épuisées,
+le bouton « Réessayer » relance une tentative manuelle. Pour vérifier ce comportement
 hors ligne, lancer `node --test _tests/gallery.test.cjs`.
